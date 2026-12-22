@@ -8,7 +8,7 @@ namespace Tyuiu.DerikotEA.Sprint5.Task1.V14
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #5 | Выполнил: Дерикот Е. А. | ИБКСб-26-1";
+            Console.Title = "Спринт #5 | Выполнил: Дерикот Е/. А. | ИБКСб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Класс File. Запись набора данных в текстовый файл                 *");
